@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.bak
+*.zip
+*_spec.json
+dist/
+build/
+.DS_Store
+*.log
+.claude/
+server/uploads/
+client/dist/
+client/node_modules/
+server/node_modules/
+
+# Temp folder — logs and non-essential files
+temp/*
+temp/logs/*
+temp/build-artifacts/*
+temp/unused-assets/*
+!temp/**/.gitkeep
